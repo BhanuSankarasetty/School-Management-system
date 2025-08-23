@@ -56,12 +56,12 @@ java school.SchoolManagementSystemMain
 ```
 
 ## 📊 Sample Output
-Student Alice enrolled in section A
-Course Calculus assigned to Dr. Smith
-Attendance marked: PRESENT
-Exam result Alice: 90
-Invoice status: PAID
-Book borrowed: Effective Java (Available: false)
+- Student Alice enrolled in section A
+- Course Calculus assigned to Dr. Smith
+- Attendance marked: PRESENT
+- Exam result Alice: 90
+- Invoice status: PAID
+- Book borrowed: Effective Java (Available: false)
 
 ## 📂 .gitignore
 
@@ -83,8 +83,8 @@ Book borrowed: Effective Java (Available: false)
 
 ## 📌 Future Enhancements
 
-REST API for integration with frontend
+- REST API for integration with frontend
 
-Database support (MySQL / PostgreSQL)
+- Database support (MySQL / PostgreSQL)
 
-GUI-based or web-based dashboard
+- GUI-based or web-based dashboard
