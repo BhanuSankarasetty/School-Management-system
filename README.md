@@ -19,6 +19,9 @@ It provides a structured and extensible way to handle students, courses, attenda
 
 🏗 LLD Approach – Designed with modular packages for scalability
 
+## System Architecture
+![System Architecture](/assets/Diagram.png)
+
 ## 🏗 Project Structure
 ```
 src/
