@@ -56,12 +56,15 @@ java school.SchoolManagementSystemMain
 ```
 
 ## 📊 Sample Output
-- Student Alice enrolled in section A
-- Course Calculus assigned to Dr. Smith
-- Attendance marked: PRESENT
-- Exam result Alice: 90
-- Invoice status: PAID
-- Book borrowed: Effective Java (Available: false)
+
+```
+Student Alice enrolled in section A
+Course Calculus assigned to Dr. Smith
+Attendance marked: PRESENT
+Exam result Alice: 90
+Invoice status: PAID
+Book borrowed: Effective Java (Available: false)
+```
 
 ## 📂 .gitignore
 
